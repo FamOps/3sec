@@ -17,8 +17,9 @@
     <meta property="og:title" content="3SEC — 일상의 결정을 더 가볍게" />
     <meta
       property="og:description"
-      content="복잡한 선택을 3초 안에 끝내는 생활 기술을 만듭니다."
+      content="복잡한 선택을 3초 안에 끝내는 생활 기술을 만듭니다. 첫 번째 제품, 3초 메뉴를 만나보세요."
     />
+    <meta property="og:image" content="https://famops.github.io/3sec/assets/images/3sec-menu/thumbnail_1932x828.png" />
     <title>3SEC — 일상의 결정을 더 가볍게</title>
     <script>document.documentElement.classList.add('js');</script>
     <link rel="icon" href="assets/images/brand-mark.svg" type="image/svg+xml" />
@@ -105,23 +106,34 @@
             <p class="section-label">PRODUCT 01</p>
             <h2>오늘 뭐 먹지?<br /><span>3초 메뉴</span></h2>
             <p>
-              냉장고 속 재료와 지금의 상황을 고르면 집밥부터 배달·외식까지 바로 결정해 주는 모바일 생활 도구입니다.
+              냉장고 속 재료 2개와 지금의 상황을 고르면 집밥·아이반찬부터 배달·외식, 과거 기록 룰렛까지 3초 만에 결정해 주는 모바일 생활 유틸리티입니다.
             </p>
             <ul class="feature-list">
-              <li><strong>즉시 추천</strong><span>오프라인 메뉴 데이터로 빠른 결과</span></li>
-              <li><strong>상황 맞춤</strong><span>아이 연령, 재료, 기분까지 반영</span></li>
-              <li><strong>행동 연결</strong><span>장보기와 배달까지 자연스럽게</span></li>
+              <li><strong>0.01초 즉시 추천</strong><span>759개 오프라인 식단 DB와 22종 전용 식재료 아이콘</span></li>
+              <li><strong>연령·룰렛·AI 연동</strong><span>영유아·유아·초등 맞춤, 과거 기록 룰렛, ChatGPT·Gemini 전송</span></li>
+              <li><strong>행동까지 연결</strong><span>부족 재료 장보기 투두, 쿠팡 로켓배송, 배달앱 딥링크</span></li>
             </ul>
-            <a class="button button-dark" href="intoss://3sec-menu" aria-label="토스 앱에서 3초 메뉴 열기">토스에서 3초 메뉴 열기</a>
+            <div class="product-actions">
+              <a class="button button-dark" href="intoss://3sec-menu" aria-label="토스 앱에서 3초 메뉴 열기">토스에서 3초 메뉴 열기</a>
+              <a class="button button-secondary" href="kitchen/">자세히 보기</a>
+              <a class="text-link" href="kitchen/guide/">사용 가이드 <span aria-hidden="true">→</span></a>
+            </div>
           </div>
 
-          <div class="product-visual" data-reveal>
-            <img
-              src="assets/images/product-preview.svg"
-              alt="3초 메뉴 앱의 재료 선택과 메뉴 추천 화면 예시"
-              width="720"
-              height="760"
-            />
+          <div class="product-visual product-visual-stack" data-reveal>
+            <div class="product-thumb-card">
+              <img
+                src="assets/images/3sec-menu/thumbnail_1932x828.png"
+                alt="3초 메뉴 대표 소개 배너 — 오늘 뭐 먹지? 3초 메뉴로 끝"
+                width="1932"
+                height="828"
+              />
+            </div>
+            <div class="product-mini-screens">
+              <img src="assets/images/3sec-menu/screenshot_1.png" alt="3초 냉장고 파먹기 식재료 선택 화면" width="636" height="1048" />
+              <img src="assets/images/3sec-menu/screenshot_2.png" alt="아이 연령 맞춤 15분 초간단 레시피 결과 카드" width="636" height="1048" />
+              <img src="assets/images/3sec-menu/screenshot_3.png" alt="부족한 재료 스마트 장보기 투두 화면" width="636" height="1048" />
+            </div>
           </div>
         </div>
       </section>
@@ -167,8 +179,15 @@
           <img src="assets/images/brand-mark.svg" alt="" width="30" height="30" />
           <span>3SEC</span>
         </a>
-        <p>Small decisions, better days.</p>
-        <p>© <span data-year></span> 3SEC.</p>
+        <nav class="footer-links" aria-label="정책 및 지원">
+          <a href="kitchen/">3초 메뉴</a>
+          <a href="kitchen/guide/">사용 가이드</a>
+          <a href="privacy/">개인정보처리방침</a>
+          <a href="terms/">이용약관</a>
+          <a href="support/">고객지원</a>
+          <a href="mailto:redsunjin@gmail.com">문의하기</a>
+        </nav>
+        <p>© <span data-year></span> 3SEC · WooFam.</p>
       </div>
     </footer>
   </body>
