@@ -415,3 +415,8 @@ button { font: inherit; }
     margin-right: auto;
   }
 }
+
+.site-nav a[aria-current="page"] {
+  color: var(--accent, #3182f6);
+  font-weight: 800;
+}
