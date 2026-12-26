@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="sec3-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3182F6" />
+      <stop offset="100%" stop-color="#1B64DA" />
+    </linearGradient>
+    <linearGradient id="sec3-spark" x1="270" y1="74" x2="392" y2="292" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE066" />
+      <stop offset="100%" stop-color="#FF8A3D" />
+    </linearGradient>
+  </defs>
+  <!-- Apps in Toss 규격 준수: 각진 정사각형 꽉 찬 배경 -->
+  <rect width="512" height="512" fill="url(#sec3-bg)" />
+  <!-- 냄비 손잡이 -->
+  <path d="M90 262h38M384 262h38" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round" stroke-opacity="0.92" />
+  <!-- 냄비 몸통 -->
+  <path d="M128 240h256v102a80 80 0 0 1-80 80H208a80 80 0 0 1-80-80V240Z" fill="#FFFFFF" />
+  <!-- 냄비 하이라이트 -->
+  <path d="M176 346h76" stroke="#D0E4FF" stroke-width="24" stroke-linecap="round" />
+  <!-- 냄비 뚜껑 -->
+  <path d="M134 204c0-28 40-44 102-44 24 0 44 3 62 9" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round" />
+  <circle cx="218" cy="134" r="22" fill="#FFFFFF" />
+  <!-- 3초 결정 스파크 -->
+  <path d="M350 80 262 204h56l-26 100 110-134h-56l4-90Z" fill="url(#sec3-spark)" stroke="#1B64DA" stroke-width="14" stroke-linejoin="round" />
+</svg>

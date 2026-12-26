@@ -1,19 +1,21 @@
 <!doctype html>
 <!--
-  3초 키친 사용 가이드 초안
-  TODO[kitchen-guide]: 실제 앱 버전과 화면명이 확정되면 단계, 버튼명, 스크린샷, 문제 해결 내용을 검증해 갱신합니다.
-  앱에서 특정 항목을 직접 열 수 있도록 section id는 변경하지 않습니다.
+  3초 메뉴 (3sec-menu) 공식 사용 가이드
+  앱에서 특정 항목을 직접 열 수 있도록 section id(ingredients, context, result, troubleshooting)를 유지합니다.
 -->
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="noindex, nofollow" />
-    <meta name="description" content="3초 키친의 기본 사용 흐름을 안내하는 준비 문서입니다." />
-    <meta name="theme-color" content="#1769ff" />
-    <title>3초 키친 사용 가이드 — 준비 중 | 3SEC</title>
+    <meta name="description" content="3초 메뉴의 재료 선택, 연령·배달·룰렛·AI 연동, 결과 카드 및 장보기 활용법을 안내합니다." />
+    <meta name="theme-color" content="#3182f6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="3초 메뉴 사용 가이드 | 3SEC" />
+    <meta property="og:description" content="냉장고 재료 2개로 3초 만에 오늘 메뉴와 장보기까지 끝내는 방법을 확인하세요." />
+    <meta property="og:image" content="https://famops.github.io/3sec/assets/images/3sec-menu/thumbnail_1932x828.png" />
+    <title>3초 메뉴 사용 가이드 | 3SEC</title>
     <script>document.documentElement.classList.add('js');</script>
-    <link rel="icon" href="../../assets/images/brand-mark.svg" type="image/svg+xml" />
+    <link rel="icon" href="../../assets/images/3sec-menu/icon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&amp;family=Noto+Sans+KR:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
@@ -26,45 +28,80 @@
       <div class="shell nav-wrap">
         <a class="brand" href="../../" aria-label="3SEC 브랜드 홈"><img src="../../assets/images/brand-mark.svg" alt="" width="34" height="34" /><span>3SEC</span></a>
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">메뉴 열기</span><span></span><span></span></button>
-        <nav id="site-nav" class="site-nav" aria-label="주요 메뉴"><a href="../">3초 키친</a><a href="../../value/">3초 가성비</a><a href="../../privacy/">개인정보</a><a class="nav-cta" href="intoss://3sec-menu">앱에서 시작하기</a></nav>
+        <nav id="site-nav" class="site-nav" aria-label="주요 메뉴"><a href="../">3초 메뉴</a><a href="../../value/">3초 가성비</a><a href="../../privacy/">개인정보</a><a class="nav-cta" href="intoss://3sec-menu">토스에서 시작하기</a></nav>
       </div>
     </header>
 
     <main id="main" class="subpage-main">
       <section class="document-hero">
         <div class="shell" data-reveal>
-          <span class="status-badge is-draft">사용 가이드 초안</span>
-          <p class="page-kicker">3SEC HELP · KITCHEN</p>
-          <h1>3초 키친<br />사용 가이드</h1>
-          <p>앱에서 메뉴를 결정하고 다음 행동으로 이어지는 기본 흐름을 미리 정리했습니다.</p>
+          <span class="status-badge">공식 사용 가이드</span>
+          <p class="page-kicker">3SEC HELP · 3초 메뉴</p>
+          <h1>3초 메뉴<br />사용 가이드</h1>
+          <p>집밥·아이반찬, 배달·외식, 과거 기록 룰렛과 외부 AI 연동까지 3초 만에 활용하는 방법을 정리했습니다.</p>
         </div>
       </section>
       <div class="document-layout">
-        <aside class="document-notice"><strong>준비 중인 문서입니다.</strong> 실제 앱 화면과 기능 검증이 완료된 뒤 버튼명, 화면 이미지, 문제 해결 내용을 최종 확정합니다.</aside>
-        <div class="document-meta"><span>문서 상태: 초안</span><span>최종 수정: 2026-08-19</span><span>대상: 3초 키친</span></div>
+        <div class="document-meta"><span>문서 상태: 정식 발행</span><span>최종 수정: 2026-12-26</span><span>대상: 3초 메뉴 (3sec-menu)</span></div>
 
         <section id="ingredients" class="document-section">
-          <h2>1. 재료 선택</h2>
-          <p>냉장고에 있는 재료를 선택하거나 음성으로 입력해 추천의 출발점을 만듭니다.</p>
-          <div class="document-placeholder"><strong>출시 전 추가할 내용</strong><span>재료 선택 화면 이미지, 음성 입력 권한 안내, 선택 가능한 재료 범위</span></div>
+          <h2>1. 보유 식재료 선택</h2>
+          <p><strong>집밥</strong> 탭에서 계란·두부·애호박 등 자주 쓰는 22종 전용 아이콘 식재료 중 집에 있는 재료 2~3개를 터치하세요. 기본 10종 외의 재료는 <strong>재료 더보기</strong>를 눌러 펼치거나 직접 입력할 수 있습니다.</p>
+          <ul>
+            <li><strong>음성 말하기</strong>: 상단 음성 버튼을 누르고 “계란 두부 있어”처럼 말하면 일치하는 재료가 자동으로 선택됩니다.</li>
+            <li><strong>직접 입력</strong>: 목록에 없는 재료(예: 참치, 김치)도 입력창에 적어 바로 추가할 수 있습니다.</li>
+          </ul>
+          <figure class="guide-figure">
+            <img src="../../assets/images/3sec-menu/screenshot_1.png" alt="3초 메뉴 재료 및 연령대 선택 화면" width="636" height="1048" />
+          </figure>
         </section>
+
         <section id="context" class="document-section">
-          <h2>2. 상황 설정</h2>
-          <p>아이 연령, 식사 상황, 원하는 메뉴 분위기처럼 지금의 조건을 선택합니다.</p>
-          <div class="document-placeholder"><strong>출시 전 추가할 내용</strong><span>연령별 기준, 상황 선택 예시, 추천 결과에 반영되는 항목</span></div>
+          <h2>2. 연령·배달·룰렛 및 AI 연동</h2>
+          <p>오늘 상황에 맞춰 3가지 모드와 외부 AI 연동을 자유롭게 선택할 수 있습니다.</p>
+          <ul>
+            <li><strong>아이 연령대 맞춤</strong>: 영유아(1-3세 저염), 유아식(4-7세 키즈), 초등생(8세+ 영양) 중 선택하면 간과 식감 팁이 자동 조정됩니다.</li>
+            <li><strong>배달·외식 모드</strong>: 오늘의 기분과 동반 인원(아이와 함께 / 어른들끼리)을 고르면 메뉴와 주문 체크포인트, 배달앱 연결 버튼을 제공합니다.</li>
+            <li><strong>과거 기록 룰렛</strong>: 최근 먹은 메뉴를 자동으로 제외하고 새로운 메뉴를 뽑거나, 내 히스토리(단골 메뉴) 중에서 랜덤으로 결정합니다.</li>
+            <li><strong>외부 AI 전송·받아오기</strong>: 상단 <strong>AI 전송</strong> 버튼으로 현재 조건과 최근 먹은 메뉴 제외 조건이 담긴 프롬프트를 ChatGPT·Gemini·Claude로 보내고, 받은 답변을 다시 3초 메뉴 카드로 불러올 수 있습니다.</li>
+          </ul>
         </section>
+
         <section id="result" class="document-section">
-          <h2>3. 결과 확인</h2>
-          <p>추천 메뉴와 필요한 재료를 확인하고 장보기 또는 배달 같은 다음 행동을 선택합니다.</p>
-          <div class="document-placeholder"><strong>출시 전 추가할 내용</strong><span>결과 카드 설명, 저장·공유 방법, 추천이 마음에 들지 않을 때의 재선택 방법</span></div>
+          <h2>3. 3초 결과 확인 및 장보기·공유</h2>
+          <p><strong>3초 만에 메뉴 결정하기</strong>를 누르면 759개 오프라인 식단 DB에서 즉시 맞춤 메뉴 카드가 생성됩니다.</p>
+          <ul>
+            <li><strong>15분 초간단 조리법</strong>: 키즈 팁과 3~4단계 조리 순서를 한눈에 확인합니다.</li>
+            <li><strong>장보기 담기 &amp; 쿠팡 연결</strong>: 부족한 재료를 <strong>장보기 담기</strong>로 투두에 추가하고, 체크박스 관리 및 쿠팡 로켓배송 검색으로 바로 이동할 수 있습니다.</li>
+            <li><strong>공유 &amp; 카드 저장</strong>: 가족에게 텍스트로 공유하거나 600×700 PNG 레시피 카드 이미지로 저장할 수 있습니다. 마음에 들지 않으면 <strong>다른 메뉴 추천</strong>으로 중복 없이 새로 받으세요.</li>
+          </ul>
+          <figure class="guide-figure">
+            <img src="../../assets/images/3sec-menu/screenshot_2.png" alt="3초 메뉴 추천 결과 카드 화면" width="636" height="1048" />
+          </figure>
         </section>
+
         <section id="troubleshooting" class="document-section">
-          <h2>4. 문제 해결</h2>
-          <p>앱 실행, 음성 권한, 데이터 저장과 관련된 자주 묻는 질문을 이 영역에 추가할 예정입니다.</p>
-          <a class="back-link" href="../../support/">고객지원 준비 페이지 보기 →</a>
+          <h2>4. 자주 묻는 질문 &amp; 문제 해결</h2>
+          <ul>
+            <li><strong>히스토리와 장보기 목록을 백업하고 싶어요</strong>: 하단 <strong>히스토리</strong> 탭 상단의 <strong>백업/복원</strong> 버튼에서 JSON 파일 다운로드 또는 클립보드 복사로 안전하게 백업·복원할 수 있습니다.</li>
+            <li><strong>음성 인식이 작동하지 않아요</strong>: 일부 인앱 브라우저나 마이크 권한 거부 상태에서는 음성 인식이 제한될 수 있으며, 재료 칩 터치 또는 직접 입력으로 동일하게 이용할 수 있습니다.</li>
+            <li><strong>인터넷이 느리거나 오프라인에서도 되나요?</strong>: 759개 핵심 식단 DB가 앱 안에 내장되어 있어 주요 재료 조합은 네트워크 없이도 즉시 추천됩니다.</li>
+          </ul>
+          <a class="back-link" href="../../support/">고객지원 및 문의 안내 보기 →</a>
         </section>
       </div>
     </main>
-    <footer class="site-footer"><div class="shell footer-inner"><a class="brand footer-brand" href="../../"><img src="../../assets/images/brand-mark.svg" alt="" width="30" height="30" /><span>3SEC</span></a><p>Small decisions, better days.</p><p>© <span data-year></span> 3SEC.</p></div></footer>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="brand footer-brand" href="../../"><img src="../../assets/images/brand-mark.svg" alt="" width="30" height="30" /><span>3SEC</span></a>
+        <nav class="footer-links" aria-label="정책 및 지원">
+          <a href="../../privacy/">개인정보처리방침</a>
+          <a href="../../terms/">이용약관</a>
+          <a href="../../support/">고객지원</a>
+          <a href="mailto:redsunjin@gmail.com">문의하기</a>
+        </nav>
+        <p>© <span data-year></span> 3SEC · WooFam.</p>
+      </div>
+    </footer>
   </body>
 </html>
