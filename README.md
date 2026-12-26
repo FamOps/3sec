@@ -11,8 +11,8 @@
 
 향후 제품 출시와 앱 내 도움말 연결을 위해 다음 경로를 미리 구성했습니다.
 
-- 3초 키친: [`kitchen/`](kitchen/)
-- 3초 키친 사용 가이드: [`kitchen/guide/`](kitchen/guide/)
+- 3초 메뉴: [`kitchen/`](kitchen/)
+- 3초 메뉴 사용 가이드: [`kitchen/guide/`](kitchen/guide/)
 - 3초 가성비 준비 페이지: [`value/`](value/)
 - 3초 가성비 사용 가이드 골격: [`value/guide/`](value/guide/)
 - 개인정보 처리방침 골격: [`privacy/`](privacy/)
@@ -23,7 +23,7 @@
 
 ## 브랜드 스타일 관리
 
-브랜드 홈과 향후 추가할 3초 키친·3초 가성비·가이드·정책 페이지는 [`BRAND_STYLE_GUIDE.md`](BRAND_STYLE_GUIDE.md)를 기준으로 제작합니다. 전역 색상과 글꼴, 공통 레이아웃은 [`assets/css/site.css`](assets/css/site.css)의 토큰과 공통 클래스를 사용합니다.
+브랜드 홈과 향후 추가할 3초 메뉴·3초 가성비·가이드·정책 페이지는 [`BRAND_STYLE_GUIDE.md`](BRAND_STYLE_GUIDE.md)를 기준으로 제작합니다. 전역 색상과 글꼴, 공통 레이아웃은 [`assets/css/site.css`](assets/css/site.css)의 토큰과 공통 클래스를 사용합니다.
 
 - 화면을 수정하기 전에 브랜드 가이드의 새 페이지 체크리스트를 확인합니다.
 - 방문자용 CTA에는 GitHub 저장소 대신 실제 서비스·가이드·정책 주소를 사용합니다.
