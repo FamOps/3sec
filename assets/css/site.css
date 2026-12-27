@@ -407,6 +407,17 @@ button { font: inherit; }
   color: var(--blue);
 }
 
+.copyright-link {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.copyright-link:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
 @media (max-width: 760px) {
   .screenshot-gallery {
     grid-template-columns: 1fr;

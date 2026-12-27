@@ -1,6 +1,6 @@
 {
-  "name": "3SEC",
-  "short_name": "3SEC",
+  "name": "3초",
+  "short_name": "3초",
   "description": "일상의 결정을 더 가볍게 만드는 생활 기술 스튜디오",
   "start_url": "./",
   "display": "standalone",
